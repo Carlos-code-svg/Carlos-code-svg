@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Albacete ¡Ponte en Marcha!</string>
+    <string name="btn_map">Mapa de Aparcamientos</string>
+    <string name="btn_bus">Horarios de Autobús</string>
+    <string name="btn_share">Movilidad Compartida</string>
+    <string name="btn_profile">Perfil de Usuario</string>
+</resources>
